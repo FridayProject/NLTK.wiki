@@ -10,3 +10,15 @@ NLTK로 배우는 개체명인식(NER) 실습하기  : http://blog.naver.com/b
 NLTK로 배우는 개체명인식(NER) 실습하기2 :  http://blog.naver.com/bcj1210/221144668992
 
 문장분리~개체명 인식까지 총 정리  : http://blog.naver.com/bcj1210/221145111286
+
+### 시작
+
+## 설치
+
+- [MAC] pip 설치 커맨드 : sudo easy_install pip 
+
+NLTK 설치 URL : http://www.nltk.org/install.html
+
+
+
+
